@@ -9,7 +9,7 @@ Android 10+ lets only the focused app and the default keyboard read the clipboar
 ## Features
 
 - Last 10 text copies, newest first; blank and duplicate copies are skipped.
-- Password fields and items marked sensitive are never stored or shown.
+- Copies marked sensitive (password managers) are skipped, and the strip is hidden in password fields.
 - Local only: no INTERNET permission, backup disabled.
 
 ## Build
